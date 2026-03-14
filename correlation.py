@@ -280,5 +280,5 @@ if __name__ == "__main__":
         blit=False
     )
 
-    print(f"🚀 Launching visualization ({len(corr_matrices)} frames)...")
+    print(f" Launching visualization ({len(corr_matrices)} frames)...")
     plt.show()
